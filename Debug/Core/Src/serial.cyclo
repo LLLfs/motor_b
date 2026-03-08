@@ -1,0 +1,3 @@
+../Core/Src/serial.c:15:9:uart_parse_packet	23
+../Core/Src/serial.c:86:6:uart_rx_init	1
+../Core/Src/serial.c:91:6:uart_data_process	2

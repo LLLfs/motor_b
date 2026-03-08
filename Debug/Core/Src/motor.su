@@ -1,0 +1,3 @@
+../Core/Src/motor.c:10:6:motor_init	8	static
+../Core/Src/motor.c:19:6:motor_dutyA	16	static
+../Core/Src/motor.c:34:6:motor_dutyB	16	static

@@ -1,0 +1,4 @@
+../Core/Src/justfloat.c:13:6:Float_to_Byte	24	static
+../Core/Src/justfloat.c:31:6:JustFloat_Test_one	24	static
+../Core/Src/justfloat.c:50:6:JustFloat_Test_two	24	static
+../Core/Src/justfloat.c:78:6:JustFloat_Test_three	32	static
